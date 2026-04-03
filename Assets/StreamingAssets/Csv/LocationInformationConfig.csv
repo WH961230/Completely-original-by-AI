@@ -1,0 +1,15 @@
+﻿Sign,Description
+string,string
+标识,描述
+DarkKitchen_Global,暗黑厨房全局管理
+DarkKitchen_Customer,顾客生成与游荡
+DarkKitchen_Harvester,采集者仆从待命点
+DarkKitchen_Cauldron,炼金锅位置
+DarkKitchen_Counter,交付台位置
+DarkKitchen_IngredientSpot_0,采集点-香菇
+DarkKitchen_IngredientSpot_1,采集点-番茄
+DarkKitchen_IngredientSpot_2,采集点-面包
+DarkKitchen_CustomerSpot_0,顾客生成点A
+DarkKitchen_CustomerSpot_1,顾客生成点B
+DarkKitchen_TableSpot_0,餐桌位置A
+DarkKitchen_TableSpot_1,餐桌位置B

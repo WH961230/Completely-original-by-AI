@@ -4,5 +4,12 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
-  m_configObjects: {}
+  m_Scenes:
+  - enabled: 1
+    path: Assets/LazyPan/Bundles/Scenes/Launch.unity
+    guid: 59eb212ea44d1cb41b74f3997ee96eca
+  - enabled: 1
+    path: Assets/LazyPan/Bundles/Scenes/DarkKitchen.unity
+    guid: bed71d0917a5c4d48aedb16396ad64ca
+  m_configObjects:
+    com.unity.addressableassets: {fileID: 11400000, guid: 5ec1a0bed72dfe0419614ecd1a4f095d, type: 2}

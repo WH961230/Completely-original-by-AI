@@ -1,0 +1,16 @@
+﻿Sign,Name,Description
+string,string,string
+标识,名字,描述
+Behaviour_Event_HarvesterMoveToIngredient,采集者-前往采集点,采集者仆从自动行走到指定采集点取食材
+Behaviour_Event_HarvesterDeposit,采集者-放入食材,采集者仆从将食材放入炼金锅
+Behaivour_Event_HarvesterIdle,采集者-待命,采集者仆从待机状态
+Behaviour_Event_HarvesterReturn,采集者-返回,采集者仆从返回采集点待命
+Behaviour_Event_CustomerWaitAndLeave,顾客-等待与离开,顾客到达后等待菜品，超时或获得菜品后离开
+Behaviour_Event_CustomerEat,顾客-用餐,顾客取餐后用餐，增加满意度
+Behaviour_Event_CustomerLeave,顾客-离店,顾客用餐完毕后离开
+Behaviour_Event_CauldronCook,炼金锅-制作,炼金锅接收食材后开始制作菜品
+Behaviour_Event_CauldronReady,炼金锅-完成,菜品制作完成，等待取餐
+Behaviour_Event_CounterDeliver,交付台-交付,交付台将菜品交给顾客
+Behaviour_Event_CounterWait,交付台-待命,交付台待机等待炼金锅出餐
+Behaviour_Event_WindowsTransparent,桌面透明,桌面透明
+Behaviour_Input_QuitGame,退出游戏,退出游戏
